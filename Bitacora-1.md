@@ -10,3 +10,6 @@ El primer problema del equipo vino en el tercer paso del armado, cuando nos dimo
 
 Mientras celebrabamos nuestra victoria en contra de nuestra nula capacidad motriz, uno de los cables de nuestros motores se había salido. Eventualmente y mientras continuabamos con el proceso de armado, uno de los  ingenieros de la empresa nos ayudó a soldar el cable y pudimos continuar el proceso de armado de la parte inferior del chasis, solo con la complicación de tener que concentrarnos mucho para encajar pernos.
 
+
+Durante el armado del chasis superior, nos dimos cuenta de que algunas de las piezas que aparecían en el instructivo diferían con las que tenía el equipo, lo que condujo a que instalaramos mal la cámara y en medio del paso 7, tuvieramos que retroceder y reinstalarla.
+
