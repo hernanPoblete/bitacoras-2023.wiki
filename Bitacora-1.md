@@ -1,7 +1,6 @@
 # Bitacora 1
 
-<!-- Mencionar las actividades realizadas respecto al curso y el desafío semanal -->
-Esta primera semana de trabajo, se nos encomendó armar el modelo Mark-3 de la empresa, bajo supervisión y con ayuda de nuestros superiores. La actividad se realizó en equipos de 3 personas y tardó una una hora y media aproximadamente. <br>
+Esta primera semana de trabajo, se nos encomendó armar el modelo Mark-3 de la empresa, bajo supervisión y con ayuda de nuestros superiores. La actividad se realizó en equipos de 3 personas y tardó una una hora y media aproximadamente.
 
 Durante la actividad, se nos entregó un instructivo con una serie de pasos a seguir para llevar a cabo el armado del modelo.
 
@@ -10,5 +9,4 @@ Durante la actividad, se nos entregó un instructivo con una serie de pasos a se
 El primer problema del equipo vino en el tercer paso del armado, cuando nos dimos cuenta de que los pasos iban a requerir un esfuerzo de motricidad fina. Requirió gran concentración y cuidado, pero eventualmente, logramos hacer que los pernos encajaran. 
 
 Mientras celebrabamos nuestra victoria en contra de nuestra nula capacidad motriz, uno de los cables de nuestros motores se había salido. Eventualmente y mientras continuabamos con el proceso de armado, uno de los  ingenieros de la empresa nos ayudó a soldar el cable y pudimos continuar el proceso de armado de la parte inferior del chasis, solo con la complicación de tener que concentrarnos mucho para encajar pernos.
-
 
