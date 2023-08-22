@@ -13,3 +13,16 @@ Mientras celebrabamos nuestra victoria en contra de nuestra nula capacidad motri
 
 Durante el armado del chasis superior, nos dimos cuenta de que algunas de las piezas que aparecían en el instructivo diferían con las que tenía el equipo, lo que condujo a que instalaramos mal la cámara y en medio del paso 7, tuvieramos que retroceder y reinstalarla.
 
+## Activación del duckiebot: ¿Qué le pasa a mi robot?
+
+Finalizado el proceso de armado, se nos pidió que nos acercaramos a los ingenieros de la empresa para poder realizar la activación del duckiebot (al cual bautizamos como Duck-e). El ingeniero que nos ayudó estuvo un tiempo trabajando en la activación, pero finalmente ocurrió. Duck-e estaba vivo y a la espera de ser conducido. Con un comando de el control asociado al duckiebot, este empezó a girar.
+
+Resulta que solo una de las ruedas respondía correctamente al comando. Tuvimos que realizar un diagnostico al robot. Las hipótesis que teníamos eran las siguientes:
+
+1. Se había salido otro cable de alguno del motor que no funcionaba.
+2. Los cables de los motores estaban mal conectados al puente H.
+3. El puente H estaba defectuoso.
+
+Una reconección del puente H, donde el equipo se aseguró de comprobar que todos los cables estuvieran bien conectados y donde se intercambió la posición de los motores, permitió darse cuenta de que el error estaba en el puente H y no en los motores.
+
+Finalmente, con el reemplazo del componente defectuoso, Duck-e está en condiciones de ser operado, dando por finalizada la actividad.
