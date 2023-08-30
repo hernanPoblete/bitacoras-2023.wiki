@@ -12,3 +12,11 @@ Lo primero es crear una conexión a través de ssh para poder comunicarnos con e
 lo físico (se establece una conexión inalámbrica).
 
 Esta conexión que tenemos con el robot es lo suficientemente fuerte para que nosotros podamos hablar (a través de mensajes en consola) con él y este responda.
+
+## Queremos que el robot opere sistematicamente
+
+Entonces, necesitamos un sistema operativo para robots. Afortunadamente, la herramienta exacta existe. <br>
+
+![ros](https://tknika.eus/wp-content/uploads/2022/10/ros.png)
+
+En lo que sigue, aprendimos a mandar mensajes específicos al robot, diciendole que se mueva y que gire a una determinada velocidad y velocidad angular. Por último, quedamos con la labor de editar un script en python para que el robot se moviera al recibir señales del mando al que está asociado. El script era un modelo prefabricado, al cual había que agreagarle ciertos parámetros. La inserción de estos puede pensarse como un ejercicio de mecánica en coordenadas cartesianas las cuales se transforman posteriormente a polares, de donde se obtienen componentes separadas de velocidad radial y angular. Además, considerando que el 0 del mando no es perfecto, se añade una cierta tolerancia como variable. Para las velocidades, se toma el máximo entre la señal axial menos la tolerancia y 0. De este modo, para diferencias negativas entre señal axial y tolerancia, simplemente se anula la velocidad.
