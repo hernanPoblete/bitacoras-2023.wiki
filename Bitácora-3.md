@@ -7,3 +7,14 @@ El primer desafío que surgió al hacer que nuestro robot pudiera moverse, vino 
 
 ## Gira por favor.
 
+Resuelto el problema de entendimiento del concepto, empezamos con nuestra primera prueba con el script. Movimos el joystick en el eje x y... ¡Nada! si bien don Dim a Duck no giraba. No conforme con lo anterior se movía considerablemente más lento al intentar girar. Habíamos hecho que la velocidad radial dependa completamente de y, haciendo que el robot no se moviera como queríamos. Tomó varios intentos, un poco de desesperación y ayuda de los ingenieros senior, pero logramos hacer que el robot se movieviera relativamente bien.
+
+Después de testear un poco en un ambiente (no tan) controlado, teníamos el script listo, solo quedaba la prueba de fuego para validar el trabajo realizado.
+
+## ¡Todo menos esto por favor! ¡No puedo ni con un auto normal!
+
+La prueba de calidad para el script consistía en hacer que el robot recorriera una pista y se detuviera cuando le pidieramos (tan obediente que es nuestro querido. ¿Cómo no amarlo?). Todo bien hasta ahí, pero quedaba una última cosa por hacer.
+
+![Estacionarse en paralelo](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.imgflip.com%2F8hyf5.jpg&f=1&nofb=1&ipt=7f7bee024c544aefe1e2649e2a4f2fd39cd9ae15310cadc7445dd4a5cf917429&ipo=images)
+
+Estacionarse en paralelo
