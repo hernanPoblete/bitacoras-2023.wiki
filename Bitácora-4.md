@@ -19,3 +19,11 @@ Para poder seguir mejorando nuestra conexión con duck dim-a-duck, necesitamos v
 ## Visión computacional
 
 El nuevo script que vamos a cargar dentro de la mente de nuestro robot, le va a permitir identificar patos.
+
+![comvis](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%3Fid%3DOIP.sbP_NehcDyqvo7NES9eY9AHaE8%26pid%3DApi&f=1&ipt=952addbb9696c4178e4d80ccfdb9f0f890fc92cc4b5a1d50b88d32638932b51f&ipo=images)
+
+Primero, necesitamos una máscara que encuentre todo el color amarillo pato. Para encontrar los parámetros adecuados se nos dio una página de collab. En nuestro caso, nos decantamos más por la base alebraica HSV (Hue, Saturation, Value por sus siglas). Ya teniendolo claro, nos pusimos a jugar con parámetros hasta encontrar una combinación que se ajustara lo suficiente.
+
+Con esta combinación, nos pusimos a programar, escribimos código hasta quedar satisfechos, creamos un nuevo tópico al cual bautizamos como "tilin", corrimos el código y...
+
+![computerfail](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fmedia.giphy.com%2Fmedia%2FKA593kO0JvXMs%2Fgiphy.gif&f=1&nofb=1&ipt=f210f6908b0aa65505a43e1910ff95a1cb978e2061929795afb866639ed6687d&ipo=images)
