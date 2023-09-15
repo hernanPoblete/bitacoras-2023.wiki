@@ -13,3 +13,9 @@ Esta fue la pregunta inicial que nuestro equipo de expertos asignados nos hizo. 
 ¿¡20.04!? El PC que tenemos con Ubuntu tiene instalado Ubuntu 22.04, pero hay una manera fácil de hacer el downgrade ¿Cierto? ¿¡CIERTO!? La verdad es que no. La única solución que existe es instalar Ubuntu desde 0 con el iso correspondiente a 20.04 . Esta reinstalación se realizará eventualmente. Mientras tanto, para seguir trabajando, se nos dio prestado un computador de la empresa.
 
 ## ¿Qué está viendo mi robot?
+
+Para poder seguir mejorando nuestra conexión con duck dim-a-duck, necesitamos ver lo que él ve. Entonces, ante esta necesidad el equipo de expertos nos da nuevas herramientas. Ahora que vemos lo que ve, podemos hacer pruebas con ello.
+
+## Visión computacional
+
+El nuevo script que vamos a cargar dentro de la mente de nuestro robot, le va a permitir identificar patos.
