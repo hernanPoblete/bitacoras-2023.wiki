@@ -27,3 +27,7 @@ Primero, necesitamos una máscara que encuentre todo el color amarillo pato. Par
 Con esta combinación, nos pusimos a programar, escribimos código hasta quedar satisfechos, creamos un nuevo tópico al cual bautizamos como "tilin", corrimos el código y...
 
 ![computerfail](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fmedia.giphy.com%2Fmedia%2FKA593kO0JvXMs%2Fgiphy.gif&f=1&nofb=1&ipt=f210f6908b0aa65505a43e1910ff95a1cb978e2061929795afb866639ed6687d&ipo=images)
+
+## Fallamos
+
+Finalmente, al conectarnos a la cámara del robot, obtuvimos rectángulos al azar, comportamiento el cual no entendemos, pero se terminó el tiempo de trabajo. En lo que sigue, tendremos que esforzarnos más para poder estar al día con el resto de los equipos de la empresa. A pesar de no terminar todo, sobrevivimos a otra semana en Duckietown.
